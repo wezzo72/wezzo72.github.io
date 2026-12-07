@@ -5,37 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Barran Dodger / Witness Remains — Forensic Verification & Completeness Index</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #222; }
-    h1, h2 { color: #1a365d; }
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+    h1, h2, h3 { color: #1a365d; }
     .disclaimer { background: #fff3cd; border-left: 4px solid #ffc107; padding: 1rem; margin: 1.5rem 0; }
     .verified { background: #d4edda; border-left: 4px solid #28a745; padding: 1rem; margin: 1.5rem 0; }
+    .probabilistic { background: #e7f3ff; border-left: 4px solid #2b6cb0; padding: 1rem; margin: 1.5rem 0; }
     a { color: #2b6cb0; }
     table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
-    th, td { border: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+    th, td { border: 1px solid #ddd; padding: 0.5rem; text-align: left; vertical-align: top; }
     th { background: #f8f9fa; }
+    code { background: #f4f4f4; padding: 0.1rem 0.3rem; border-radius: 3px; }
+    .status-note { font-size: 0.9rem; color: #555; }
   </style>
 </head>
 <body>
   <h1>Forensic Verification & Completeness Index</h1>
   <p><strong>Preservation mirror and finding aid for the Barran Dodger / The Witness Remains archive.</strong></p>
+  <p class="status-note">Last structured update: 7 December 2026. Metrics drawn from public automation status reports.</p>
 
   <div class="disclaimer">
     <strong>Legal & Intellectual Fortification Disclaimer:</strong><br>
-    This is a finding aid and preservation index only. It is <em>not</em> a court, not a verdict, not legal advice, and not a determination of any factual claim. All materials remain subject to independent verification. Primary sources should be consulted directly. No endorsement of any assertion is made or implied. All rights reserved to original authors/rights holders where applicable. Non-commercial archival and advocacy use permitted with attribution.
+    This is a finding aid and preservation index only. It is <em>not</em> a court, not a verdict, not legal advice, and not a determination of any factual claim. Cryptographic hashes and OpenTimestamps prove the existence of exact byte sequences at or before a given time; they do not prove authorship, accuracy, intent, or legal effect. All materials remain subject to independent verification. Primary sources should be consulted directly. No endorsement of any assertion is made or implied. All rights reserved to original authors/rights holders where applicable. Non-commercial archival and advocacy use permitted with attribution. PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
   </div>
 
   <h2>Purpose</h2>
-  <p>This page adds a forensically fortified, complete, and verifiable entry point to the archive. It aggregates publicly accessible preservation copies, cryptographic integrity references, and structured orientation so that the entire corpus can be examined with higher confidence in authenticity and completeness.</p>
+  <p>This page provides a forensically fortified, probabilistically transparent, and verifiable entry point to the archive. It aggregates publicly accessible preservation copies, cryptographic integrity references, automation status, and structured orientation so the corpus can be examined with higher confidence in authenticity and completeness while honestly documenting gaps.</p>
 
   <div class="verified">
     <strong>Verification Principles Applied:</strong>
     <ul>
-      <li>SHA-256 content hashes for integrity</li>
-      <li>OpenTimestamps / blockchain timestamp receipts where present</li>
-      <li>Non-destructive mirrors (originals unaltered)</li>
-      <li>Clear separation of primary documents vs. commentary</li>
-      <li>Consistent “finding aid, not a court” framing</li>
+      <li>SHA-256 content hashes for exact-byte integrity</li>
+      <li>OpenTimestamps / Bitcoin blockchain timestamp receipts (where generated and upgraded)</li>
+      <li>Non-destructive mirrors and append-only registers (source repositories unaltered)</li>
+      <li>Clear separation of primary documents vs. commentary or inference</li>
+      <li>Consistent “finding aid, not a court” framing across all mirrors</li>
+      <li>Progressive, transparent coverage: gaps are recorded rather than elided</li>
     </ul>
+  </div>
+
+  <h2>Current Verification Status</h2>
+  <p>Data from the central automation registry as of 6–7 December 2026:</p>
+  <table>
+    <thead>
+      <tr><th>Metric</th><th>Value</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Public repositories inventoried (Git tree metadata)</td>
+        <td>18</td>
+        <td>Default-branch trees; historical revisions not fully covered</td>
+      </tr>
+      <tr>
+        <td>Total blob entries inventoried</td>
+        <td>49,825</td>
+        <td>Combined listed size ~35.59 GB</td>
+      </tr>
+      <tr>
+        <td>Exact-file SHA-256 fingerprints recorded</td>
+        <td>15</td>
+        <td>~0.03% content-hash coverage; progressive</td>
+      </tr>
+      <tr>
+        <td>OpenTimestamps receipts verified against Bitcoin</td>
+        <td>0</td>
+        <td>Pending generation/upgrade; calendars free but workflow blocked</td>
+      </tr>
+      <tr>
+        <td>Private repositories not yet scanned</td>
+        <td>3</td>
+        <td>bd-press-editions, barrandodger-creative-discovery, golden-witness-preservation</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Source: <a href="https://github.com/wezzo72/OS-Barran-Dodger-Bitcoin-Archive-2026/blob/main/README.md">OS-Barran-Dodger-Bitcoin-Archive-2026 README</a> and <a href="https://github.com/wezzo72/OS-Barran-Dodger-Bitcoin-Archive-2026/blob/main/registry/SHA256_PRESERVATION_STATUS_2026-12-06.md">status report</a>.</p>
+
+  <div class="probabilistic">
+    <strong>Robust Probabilistic Completeness Assessment (factual, transparent):</strong>
+    <ul>
+      <li><strong>Tree-level inventory coverage</strong>: High for public default-branch blobs (GitHub API recursive/non-recursive walks successfully completed where available).</li>
+      <li><strong>Content-hash (SHA-256) coverage</strong>: Currently low (~0.03%). This is an explicit lower bound. Remaining items are inventoried by path/size/blob-SHA but not yet content-hashed in the master register. Progressive hashing increases the difficulty of silent alteration.</li>
+      <li><strong>Bitcoin-anchored timestamp coverage</strong>: 0 confirmed. Once receipts are upgraded, they provide cryptographic proof of existence by a specific block time; they establish nothing further.</li>
+      <li><strong>Overall forensic strength</strong>: Multi-mirror GitHub presence + tree inventories + progressive SHA-256/OpenTimestamps layering raises the cost of undetected alteration or deletion. Completeness is progressive and transparent; incomplete scans are recorded rather than claimed as total.</li>
+      <li>Independent cross-checking across mirrors further reduces the probability of coordinated silent change.</li>
+    </ul>
+    Higher-confidence verification of any specific claim requires direct inspection of primary source documents linked within the archive itself.
   </div>
 
   <h2>Core Preservation Repositories (GitHub)</h2>
@@ -45,14 +98,14 @@
     </thead>
     <tbody>
       <tr>
-        <td>the-witness-remains-blockchain-registry</td>
-        <td>Central index & automated SHA-256 / OpenTimestamps receipts</td>
-        <td><a href="https://github.com/wezzo72/the-witness-remains-blockchain-registry">View</a></td>
+        <td>OS-Barran-Dodger-Bitcoin-Archive-2026</td>
+        <td>Central automated SHA-256 / OpenTimestamps registry and inventory</td>
+        <td><a href="https://github.com/wezzo72/OS-Barran-Dodger-Bitcoin-Archive-2026">View</a></td>
       </tr>
       <tr>
-        <td>OS-Barran-Dodger-Bitcoin-Archive-2026</td>
-        <td>Blockchain timestamp of SOS website</td>
-        <td><a href="https://github.com/wezzo72/OS-Barran-Dodger-Bitcoin-Archive-2026">View</a></td>
+        <td>the-witness-remains-blockchain-registry</td>
+        <td>Index & automated non-destructive preservation receipts</td>
+        <td><a href="https://github.com/wezzo72/the-witness-remains-blockchain-registry">View</a></td>
       </tr>
       <tr>
         <td>wezzo72.github.io (this site)</td>
@@ -69,23 +122,47 @@
         <td>Complete works library (additional copies)</td>
         <td><a href="https://github.com/wezzo72/THE-WITNESS-REMAINS-COMPLETE-WORKS-LIBRARY">View</a></td>
       </tr>
+      <tr>
+        <td>barrandodger-rebuild</td>
+        <td>Rebuild of barrandodger.com from preservation copy</td>
+        <td><a href="https://github.com/wezzo72/barrandodger-rebuild">View</a></td>
+      </tr>
     </tbody>
   </table>
 
-  <h2>Primary External References</h2>
+  <h2>Key Forensic Assets on This Mirror</h2>
   <ul>
-    <li><a href="https://barrandodger.com/">barrandodger.com</a> (primary, when available)</li>
-    <li>Wix Headless mirrors (search “Barran Dodger SOS” or “Witness Remains” on Wix)</li>
+    <li><a href="/archive-index.html">Archive index (detailed finding aid)</a></li>
+    <li><a href="/every-page.html">Every page — the forensic list</a></li>
+    <li><a href="/forensic-register.html">Forensic register</a></li>
+    <li><a href="/forensic.html">Forensic terminology & independent AI evidence assessment</a></li>
+    <li><a href="/blockchain-evidence-register.html">Blockchain evidence register</a></li>
+    <li><a href="/nuclear-download.zip">Nuclear download (full site + SHA-256 list)</a> — <a href="/nuclear-download-readme.txt">readme</a></li>
+    <li><a href="/catalogue.html">Catalogue / every page overview</a></li>
+    <li><a href="/evidence-status.html">Evidence status</a></li>
   </ul>
+
+  <h2>How the Automation Works</h2>
+  <p>The central registry uses a GitHub Actions workflow (<code>.github/workflows/preserve.yml</code>) that:</p>
+  <ul>
+    <li>Triggers on weekly schedule, push to main (ignoring registry/proofs), or manual dispatch.</li>
+    <li>Scans listed repositories (public + private if token permits).</li>
+    <li>Downloads exact raw bytes, computes SHA-256, deduplicates by (repo, path, hash), retains history.</li>
+    <li>Submits OpenTimestamps stamps and attempts upgrade/verify.</li>
+    <li>Writes only to the registry repository. Source repositories are never modified.</li>
+  </ul>
+  <p class="status-note">Recent workflow runs have failed (account billing lock or token scope issues reported). Re-enable by resolving billing and ensuring a read-capable <code>GH_PAT</code> or <code>GH_ARCHIVE_TOKEN</code> secret exists. Manual SHA-256 calculations continue independently of the workflow.</p>
 
   <h2>How to Independently Verify Integrity</h2>
   <ol>
     <li>Clone or download the repository of interest.</li>
     <li>Compute SHA-256 of key files (e.g., <code>sha256sum filename</code> or equivalent).</li>
-    <li>Compare against any published hashes or OpenTimestamps proofs in the blockchain-registry repo.</li>
-    <li>Confirm blockchain timestamps via public explorers or OpenTimestamps verification tools.</li>
+    <li>Compare against published hashes in the registry CSVs or any OpenTimestamps proofs.</li>
+    <li>For a corresponding <code>.ots</code> receipt, install the OpenTimestamps client and run <code>ots verify path/to/file.ots</code> (after confirming the hash matches).</li>
+    <li>Confirm blockchain timestamps via public explorers once receipts are upgraded.</li>
     <li>Cross-reference multiple independent mirrors.</li>
   </ol>
+  <p>A successful Bitcoin-anchored proof demonstrates that the hash was committed before the Bitcoin block time. It does not establish the truth of the document's assertions.</p>
 
   <h2>Robust Factual Orientation (High-Confidence Public Elements)</h2>
   <p>The following are drawn from the public archival materials and disclaimers consistently applied across the corpus:</p>
@@ -93,20 +170,26 @@
     <li>The archive concerns writings and documents associated with Dr Richard William McLean (also known as Barran Dodger / Barran Resonance Dodger).</li>
     <li>It includes essays, declarations, gospel-style writings, and references to primary government correspondence.</li>
     <li>All mirrors explicitly state they are finding aids, not courts or verdicts.</li>
-    <li>Preservation methods include non-destructive GitHub copies and cryptographic timestamping.</li>
+    <li>Preservation methods include non-destructive GitHub copies and progressive cryptographic timestamping.</li>
     <li>An ABN (78 833 496 164) associated with Barran Dodger Legal & Ethical Trust Fund appears in some materials.</li>
   </ul>
   <p>Higher-confidence verification requires direct inspection of primary source documents linked within the archive itself.</p>
 
+  <h2>Primary External References</h2>
+  <ul>
+    <li><a href="https://barrandodger.com/">barrandodger.com</a> (primary, when available)</li>
+    <li>Wix Headless mirrors (search “Barran Dodger SOS” or “Witness Remains” on Wix)</li>
+  </ul>
+
   <h2>Completeness Statement</h2>
-  <p>This index is designed to be non-destructive and additive. It does not replace, alter, or claim to supersede any existing page or repository. Additional verification receipts and mirrors can be linked here as they are published. Last structured update: 7 December 2026.</p>
+  <p>This index is designed to be non-destructive and additive. It does not replace, alter, or claim to supersede any existing page or repository. Additional verification receipts, hashes, and mirrors can be linked here as they are published. Coverage is progressive; current gaps are explicitly recorded. Last structured update: 7 December 2026.</p>
 
   <div class="disclaimer">
-    <strong>Final Notice:</strong> Readers are encouraged to verify all materials independently. This page exists solely to increase forensic accessibility, intellectual clarity, and legal transparency of the preservation effort.
+    <strong>Final Notice:</strong> Readers are encouraged to verify all materials independently. This page exists solely to increase forensic accessibility, intellectual clarity, probabilistic transparency, and legal transparency of the preservation effort. A cryptographic commitment is not a finding of fact.
   </div>
 
   <footer>
-    <p><small>Preservation index generated as a finding aid. © respective rights holders. Not a court. Not a verdict.</small></p>
+    <p><small>Preservation index generated as a finding aid. © respective rights holders. Not a court. Not a verdict. PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.</small></p>
   </footer>
 </body>
 </html>
