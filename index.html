@@ -10,26 +10,28 @@
     .disclaimer { background: #fff3cd; border-left: 4px solid #ffc107; padding: 1rem; margin: 1.5rem 0; }
     .verified { background: #d4edda; border-left: 4px solid #28a745; padding: 1rem; margin: 1.5rem 0; }
     .probabilistic { background: #e7f3ff; border-left: 4px solid #2b6cb0; padding: 1rem; margin: 1.5rem 0; }
+    .intellectual { background: #f8f4ff; border-left: 4px solid #6b46c1; padding: 1rem; margin: 1.5rem 0; }
     a { color: #2b6cb0; }
     table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
     th, td { border: 1px solid #ddd; padding: 0.5rem; text-align: left; vertical-align: top; }
     th { background: #f8f9fa; }
     code { background: #f4f4f4; padding: 0.1rem 0.3rem; border-radius: 3px; }
     .status-note { font-size: 0.9rem; color: #555; }
+    .warning { background: #fde8e8; border-left: 4px solid #e53e3e; padding: 1rem; margin: 1.5rem 0; }
   </style>
 </head>
 <body>
   <h1>Forensic Verification & Completeness Index</h1>
   <p><strong>Preservation mirror and finding aid for the Barran Dodger / The Witness Remains archive.</strong></p>
-  <p class="status-note">Last structured update: 7 December 2026. Metrics drawn from public automation status reports.</p>
+  <p class="status-note">Last structured update: 8 December 2026. Metrics drawn from public automation status reports and independent examination of the registry.</p>
 
   <div class="disclaimer">
     <strong>Legal & Intellectual Fortification Disclaimer:</strong><br>
-    This is a finding aid and preservation index only. It is <em>not</em> a court, not a verdict, not legal advice, and not a determination of any factual claim. Cryptographic hashes and OpenTimestamps prove the existence of exact byte sequences at or before a given time; they do not prove authorship, accuracy, intent, or legal effect. All materials remain subject to independent verification. Primary sources should be consulted directly. No endorsement of any assertion is made or implied. All rights reserved to original authors/rights holders where applicable. Non-commercial archival and advocacy use permitted with attribution. PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
+    This is a finding aid and preservation index only. It is <em>not</em> a court, not a verdict, not legal advice, and not a determination of any factual claim. Cryptographic hashes and OpenTimestamps prove the existence of exact byte sequences at or before a given time; they do not prove authorship, accuracy, intent, completeness of the underlying historical record, or legal effect. All materials remain subject to independent verification. Primary sources should be consulted directly. No endorsement of any assertion is made or implied. All rights reserved to original authors/rights holders where applicable. Non-commercial archival and advocacy use permitted with attribution. PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
   </div>
 
   <h2>Purpose</h2>
-  <p>This page provides a forensically fortified, probabilistically transparent, and verifiable entry point to the archive. It aggregates publicly accessible preservation copies, cryptographic integrity references, automation status, and structured orientation so the corpus can be examined with higher confidence in authenticity and completeness while honestly documenting gaps.</p>
+  <p>This page provides a forensically fortified, probabilistically transparent, and verifiable entry point to the archive. It aggregates publicly accessible preservation copies, cryptographic integrity references, automation status, and structured orientation so the corpus can be examined with higher confidence in authenticity and completeness while honestly documenting gaps. The goal is to raise the cost of undetected alteration or selective omission and to make the current state of verification fully inspectable.</p>
 
   <div class="verified">
     <strong>Verification Principles Applied:</strong>
@@ -40,11 +42,12 @@
       <li>Clear separation of primary documents vs. commentary or inference</li>
       <li>Consistent “finding aid, not a court” framing across all mirrors</li>
       <li>Progressive, transparent coverage: gaps are recorded rather than elided</li>
+      <li>Multi-mirror presence and public registers increase the difficulty of coordinated silent change</li>
     </ul>
   </div>
 
   <h2>Current Verification Status</h2>
-  <p>Data from the central automation registry as of 6–7 December 2026:</p>
+  <p>Data from the central automation registry as of 6–7 December 2026 (confirmed by independent examination on 8 December 2026):</p>
   <table>
     <thead>
       <tr><th>Metric</th><th>Value</th><th>Notes</th></tr>
@@ -63,7 +66,7 @@
       <tr>
         <td>Exact-file SHA-256 fingerprints recorded</td>
         <td>15</td>
-        <td>~0.03% content-hash coverage; progressive</td>
+        <td>~0.03% content-hash coverage; progressive and transparent lower bound</td>
       </tr>
       <tr>
         <td>OpenTimestamps receipts verified against Bitcoin</td>
@@ -79,6 +82,10 @@
   </table>
   <p>Source: <a href="https://github.com/wezzo72/OS-Barran-Dodger-Bitcoin-Archive-2026/blob/main/README.md">OS-Barran-Dodger-Bitcoin-Archive-2026 README</a> and <a href="https://github.com/wezzo72/OS-Barran-Dodger-Bitcoin-Archive-2026/blob/main/registry/SHA256_PRESERVATION_STATUS_2026-12-06.md">status report</a>.</p>
 
+  <div class="warning">
+    <strong>Automation Status (transparent):</strong> Recent GitHub Actions runs of the central preservation workflow have failed (account billing lock or token scope issues). Manual SHA-256 calculations continue independently. Re-enable by resolving billing and ensuring a read-capable <code>GH_PAT</code> or <code>GH_ARCHIVE_TOKEN</code> secret exists. Source repositories remain unaltered.
+  </div>
+
   <div class="probabilistic">
     <strong>Robust Probabilistic Completeness Assessment (factual, transparent):</strong>
     <ul>
@@ -86,9 +93,22 @@
       <li><strong>Content-hash (SHA-256) coverage</strong>: Currently low (~0.03%). This is an explicit lower bound. Remaining items are inventoried by path/size/blob-SHA but not yet content-hashed in the master register. Progressive hashing increases the difficulty of silent alteration.</li>
       <li><strong>Bitcoin-anchored timestamp coverage</strong>: 0 confirmed. Once receipts are upgraded, they provide cryptographic proof of existence by a specific block time; they establish nothing further.</li>
       <li><strong>Overall forensic strength</strong>: Multi-mirror GitHub presence + tree inventories + progressive SHA-256/OpenTimestamps layering raises the cost of undetected alteration or deletion. Completeness is progressive and transparent; incomplete scans are recorded rather than claimed as total.</li>
-      <li>Independent cross-checking across mirrors further reduces the probability of coordinated silent change.</li>
+      <li>Independent cross-checking across mirrors further reduces the probability of coordinated silent change. The combination of public inventories, exact-byte hashes (where present), and (future) Bitcoin-anchored timestamps makes selective omission or alteration progressively more detectable.</li>
     </ul>
     Higher-confidence verification of any specific claim requires direct inspection of primary source documents linked within the archive itself.
+  </div>
+
+  <div class="intellectual">
+    <strong>Intellectual Fortification: What Cryptographic Verification Establishes (and Does Not)</strong>
+    <p>A successful SHA-256 match + upgraded OpenTimestamps receipt establishes only that a specific sequence of bytes existed in the form hashed at or before the Bitcoin block time. It does not establish:</p>
+    <ul>
+      <li>Authorship or identity of the creator</li>
+      <li>Accuracy, truth, or completeness of the assertions contained in the document</li>
+      <li>That the document is free of earlier versions, redactions, or parallel records</li>
+      <li>Legal effect, admissibility, or any judicial finding</li>
+      <li>That every relevant primary source has been preserved</li>
+    </ul>
+    <p>These distinctions are deliberate. The archive is structured so that cryptographic commitments can be examined independently of any interpretive or advocacy claims. Readers are invited to separate the integrity of the preserved bytes from the evaluation of their content.</p>
   </div>
 
   <h2>Core Preservation Repositories (GitHub)</h2>
@@ -161,6 +181,7 @@
     <li>For a corresponding <code>.ots</code> receipt, install the OpenTimestamps client and run <code>ots verify path/to/file.ots</code> (after confirming the hash matches).</li>
     <li>Confirm blockchain timestamps via public explorers once receipts are upgraded.</li>
     <li>Cross-reference multiple independent mirrors.</li>
+    <li>For this index itself: download the raw <code>index.html</code> from the repository and compute its SHA-256 to confirm it matches the version you are reading.</li>
   </ol>
   <p>A successful Bitcoin-anchored proof demonstrates that the hash was committed before the Bitcoin block time. It does not establish the truth of the document's assertions.</p>
 
@@ -182,10 +203,10 @@
   </ul>
 
   <h2>Completeness Statement</h2>
-  <p>This index is designed to be non-destructive and additive. It does not replace, alter, or claim to supersede any existing page or repository. Additional verification receipts, hashes, and mirrors can be linked here as they are published. Coverage is progressive; current gaps are explicitly recorded. Last structured update: 7 December 2026.</p>
+  <p>This index is designed to be non-destructive and additive. It does not replace, alter, or claim to supersede any existing page or repository. Additional verification receipts, hashes, and mirrors can be linked here as they are published. Coverage is progressive; current gaps are explicitly recorded. The present state (tree inventory of 49,825 public blobs, 15 exact-file SHA-256s, 0 verified Bitcoin-anchored timestamps) is a transparent lower bound, not a claim of total coverage. Last structured update: 8 December 2026.</p>
 
   <div class="disclaimer">
-    <strong>Final Notice:</strong> Readers are encouraged to verify all materials independently. This page exists solely to increase forensic accessibility, intellectual clarity, probabilistic transparency, and legal transparency of the preservation effort. A cryptographic commitment is not a finding of fact.
+    <strong>Final Notice:</strong> Readers are encouraged to verify all materials independently. This page exists solely to increase forensic accessibility, intellectual clarity, probabilistic transparency, and legal transparency of the preservation effort. A cryptographic commitment is not a finding of fact. PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.
   </div>
 
   <footer>
