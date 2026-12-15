@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wezzo72.github.io/resonata-eternis/edition/sitemap.xml
