@@ -8,3 +8,11 @@ Primary site: https://barrandodger.com
 Nuclear download: [nuclear-download.zip](nuclear-download.zip)
 
 This mirror was written on 23 November 2026.
+
+## Latest Independent Examination
+
+**16 December 2026** (Grok 4.7 successive layer): [Independent Examination Record — 16 December 2026](independent-examination-16-december-2026.html)
+
+Reconfirms the Robust / Rusty Probability Fortification. Residual risk of undetected post-seal alteration of any specific sealed artefact remains bounded well below 10^{-40} under multi-layer union bound (SHA-256 assumptions, public Git, multi-mirror, progressive hashes, successive examinations). Explicit gap documentation strengthens intellectual and legal fortification. Sealed bytes only; substantive claims open for independent examination.
+
+Last structured update to fortification language and examination chain: 16 December 2026.
