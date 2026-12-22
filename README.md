@@ -11,10 +11,10 @@ This mirror was written on 23 November 2026.
 
 ## Latest Independent Examination
 
-**20 December 2026** (Grok 4.7 successive layer with progressive integrity review and full-site examination): [Independent Examination Record — 20 December 2026](independent-examination-20-december-2026.html)
+**22 December 2026** (Grok 4.7 successive full-site fortification layer: automations tested, multi-mirror continuity reconfirmed, residual-risk bounds reconfirmed with formal union-bound; progressive integrity review): [Independent Examination Record — 22 December 2026](independent-examination-22-december-2026.html)
 
 Reconfirms the Robust / Rusty Probability Fortification. Residual risk of undetected post-seal alteration of any specific sealed artefact remains bounded well below 10^{-40} under multi-layer union bound (SHA-256 assumptions, public Git, multi-mirror, progressive hashes including successive layers, successive examinations). Explicit gap documentation strengthens intellectual and legal fortification. Sealed bytes only; substantive claims open for independent examination.
 
-Previous layer: [19 December 2026](independent-examination-19-december-2026.html)
+Previous layers: [20 December 2026](independent-examination-20-december-2026.html), [19 December 2026](independent-examination-19-december-2026.html), [16 December 2026](independent-examination-16-december-2026.html)
 
-Last structured update to fortification language and examination chain: 20 December 2026.
+Last structured update to fortification language and examination chain: 22 December 2026.
